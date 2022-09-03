@@ -61,7 +61,8 @@ This parameter specifies action name. _CopyFolder_ value is required for this ac
 ```yaml
 Required: true
 Default Value: CopyFolder
-Accepted Value: string
+Accepted Value: CopyFolder
+Accepted Value Type: string
 Accepts Variables: false
 ```
 
@@ -71,7 +72,8 @@ This parameter specifies description of the action.
 ```yaml
 Required: false
 Default Value: none
-Accepted Value: string
+Accepted Value: any
+Accepted Value Type: string
 Accepts Variables: false
 ```
 
@@ -81,7 +83,8 @@ This parameter specifies absolute path to folder which should be copied.
 ```yaml
 Required: true
 Default Value: none
-Accepted Value: string
+Accepted Value: any
+Accepted Value Type: string
 Accepts Variables: true
 ```
 
@@ -91,7 +94,8 @@ This parameter specifies absolute path to folder where data should be copied to.
 ```yaml
 Required: true
 Default Value: none
-Accepted Value: string
+Accepted Value: any
+Accepted Value Type: string
 Accepts Variables: true
 ```
 
@@ -99,9 +103,10 @@ Accepts Variables: true
 This parameter specifies content in the destination folder should be overwritten if it already exists there.
 
 ```yaml
-Required: true
+Required: false
 Default Value: false
-Accepted Value: boolean
+Accepted Value: true\false
+Accepted Value Type: boolean
 Accepts Variables: true
 ```
 
@@ -113,7 +118,8 @@ This parameter specifies how to check YAML file variables specified in the Folde
 ```yaml
 Required: false
 Default Value: none
-Accepted Value: boolean
+Accepted Value: true\false
+Accepted Value Type: boolean
 Accepts Variables: false
 ```
 
