@@ -38,7 +38,8 @@ This parameter specifies action name. _CleanFolderContents_ value is required fo
 ```yaml
 Required: true
 Default Value: CleanFolderContents
-Accepted Value: string
+Accepted Value: CleanFolderContents
+Accepted Value Type: string
 Accepts Variables: false
 ```
 
@@ -48,7 +49,8 @@ This parameter specifies description of the action.
 ```yaml
 Required: false
 Default Value: none
-Accepted Value: string
+Accepted Value: any
+Accepted Value Type: string
 Accepts Variables: false
 ```
 
@@ -58,7 +60,8 @@ This parameter specifies absolute path to folder which should be cleaned.
 ```yaml
 Required: true
 Default Value: none
-Accepted Value: string
+Accepted Value: any
+Accepted Value Type: string
 Accepts Variables: true
 ```
 
@@ -70,7 +73,8 @@ This parameter specifies how to check YAML file variables specified in the Folde
 ```yaml
 Required: false
 Default Value: none
-Accepted Value: boolean
+Accepted Value: true\false
+Accepted Value Type: boolean
 Accepts Variables: false
 ```
 
