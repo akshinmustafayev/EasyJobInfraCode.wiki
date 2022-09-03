@@ -1,1 +1,2 @@
-<img src="https://raw.githubusercontent.com/akshinmustafayev/EasyJobInfraCode/main/assets/footer.svg"/>
+***
+EasyJobInfraCode
