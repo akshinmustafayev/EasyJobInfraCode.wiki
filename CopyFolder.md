@@ -44,6 +44,15 @@ Copy folder and its contents to the specified destination
     Overwrite: true
 ```
 
+### EXAMPLE 4
+
+```yaml
+  - ActionType: CopyFolder
+    FolderSource: $varSource
+    FolderDestination: $varDest
+    Overwrite: $varOverwrite
+```
+
 ## PARAMETERS
 
 ### ActionType
@@ -53,6 +62,7 @@ This parameter specifies action name. _CopyFolder_ value is required for this ac
 Required: true
 Default Value: CopyFolder
 Accepted Value: string
+Accepts Variables: false
 ```
 
 ### ActionDescription
@@ -62,6 +72,7 @@ This parameter specifies description of the action.
 Required: false
 Default Value: none
 Accepted Value: string
+Accepts Variables: false
 ```
 
 ### FolderSource
@@ -71,6 +82,7 @@ This parameter specifies absolute path to folder which should be copied.
 Required: true
 Default Value: none
 Accepted Value: string
+Accepts Variables: true
 ```
 
 ### FolderDestination
@@ -80,6 +92,7 @@ This parameter specifies absolute path to folder where data should be copied to.
 Required: true
 Default Value: none
 Accepted Value: string
+Accepts Variables: true
 ```
 
 ### Overwrite
@@ -89,6 +102,7 @@ This parameter specifies content in the destination folder should be overwritten
 Required: true
 Default Value: false
 Accepted Value: boolean
+Accepts Variables: true
 ```
 
 ### ExactVariableCheck
@@ -100,6 +114,7 @@ This parameter specifies how to check YAML file variables specified in the Folde
 Required: false
 Default Value: none
 Accepted Value: boolean
+Accepts Variables: false
 ```
 
 ## NOTES
