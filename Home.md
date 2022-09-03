@@ -1,0 +1,8 @@
+Welcome to the EasyJobInfraCode wiki!
+
+To use EJIC:
+- Download and install .Net 6 runtime
+- Download the latest release and extract files to the desired directory
+
+To perform required tasks playbook must be created first. 
+Check out the list of available parameters and their documentation:
