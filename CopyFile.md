@@ -44,6 +44,15 @@ Copies specified file to new a directory
     Overwrite: true
 ```
 
+### EXAMPLE 4
+
+```yaml
+  - ActionType: CopyFile
+    FileSource: $varFile1
+    FileDestination: $varFile1Dest
+    Overwrite: $varFile1OverWrite
+```
+
 ## PARAMETERS
 
 ### ActionType
