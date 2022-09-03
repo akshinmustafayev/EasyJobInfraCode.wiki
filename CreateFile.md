@@ -49,6 +49,16 @@ Creates text file with the specified content in the given directory
     Append: false
 ```
 
+### EXAMPLE 4
+
+```yaml
+  - ActionType: CreateFile
+    Name: $name
+    Content: $dataFromTextFile
+    Encoding: UTF8
+    Append: false
+```
+
 ## PARAMETERS
 
 ### ActionType
@@ -56,8 +66,9 @@ This parameter specifies action name. _CreateFile_ value is required for this ac
 
 ```yaml
 Required: true
-Default Value: CopyFile
-Accepted Value: string
+Default Value: CreateFile
+Accepted Value: CreateFile
+Accepted Value Type: string
 Accepts Variables: false
 ```
 
@@ -67,34 +78,53 @@ This parameter specifies description of the action.
 ```yaml
 Required: false
 Default Value: none
-Accepted Value: string
+Accepted Value: any
+Accepted Value Type: string
+Accepts Variables: false
 ```
 
-### FileSource
-This parameter specifies absolute path to file which should be copied.
+### Name
+This parameter specifies absolute path to file name which should be saved to.
 
 ```yaml
 Required: true
 Default Value: none
-Accepted Value: string
+Accepted Value: any
+Accepted Value Type: string
+Accepts Variables: true
 ```
 
-### FileDestination
-This parameter specifies absolute path to where file should be copied.
+### Content
+This parameter specifies contents of the file.
 
 ```yaml
 Required: true
-Default Value: none
-Accepted Value: string
+Default Value: empty
+Accepted Value: any
+Accepted Value Type: string
+Accepts Variables: true
 ```
 
-### Overwrite
-This parameter specifies if file should be overwritten in the destination path if it already exists there.
+### Encoding
+This parameter specifies Unicode for the file.
 
 ```yaml
 Required: false
-Default Value: false
-Accepted Value: boolean
+Default Value: ASCII
+Accepted Value: ASCII, UTF8, UTF32, Latin1, BigEndianUnicode
+Accepted Value Type: string
+Accepts Variables: true
+```
+
+### Append
+This parameter specifies if content should be appended at the end of the file.
+
+```yaml
+Required: false
+Default Value: true
+Accepted Value: true\false
+Accepted Value Type: boolean
+Accepts Variables: true
 ```
 
 ### ExactVariableCheck
@@ -105,7 +135,9 @@ This parameter specifies how to check YAML file variables specified in the Folde
 ```yaml
 Required: false
 Default Value: none
-Accepted Value: boolean
+Accepted Value: true\false
+Accepted Value Type: boolean
+Accepts Variables: false
 ```
 
 ## NOTES
