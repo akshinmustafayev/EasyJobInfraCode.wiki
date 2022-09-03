@@ -39,6 +39,7 @@ This parameter specifies action name. _CleanFolderContents_ value is required fo
 Required: true
 Default Value: CleanFolderContents
 Accepted Value: string
+Accepts Variables: false
 ```
 
 ### ActionDescription
@@ -48,6 +49,7 @@ This parameter specifies description of the action.
 Required: false
 Default Value: none
 Accepted Value: string
+Accepts Variables: false
 ```
 
 ### FolderName
@@ -57,6 +59,7 @@ This parameter specifies absolute path to folder which should be cleaned.
 Required: true
 Default Value: none
 Accepted Value: string
+Accepts Variables: true
 ```
 
 ### ExactVariableCheck
@@ -68,6 +71,7 @@ This parameter specifies how to check YAML file variables specified in the Folde
 Required: false
 Default Value: none
 Accepted Value: boolean
+Accepts Variables: false
 ```
 
 ## NOTES
