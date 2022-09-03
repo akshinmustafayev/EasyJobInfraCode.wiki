@@ -9,3 +9,4 @@ Check out the list of available parameters and their documentation:
 - [CleanFolderContents](../wiki/CleanFolderContents) - Cleans all files and folders in the specified directory
 - [CopyFile](../wiki/CopyFile) - Copies specified file to a new directory
 - [CopyFolder](../wiki/CopyFolder) - Copies specified folder to a new directory
+- [CreateFile](../wiki/CreateFile) - Creates text file with the specified content in the given directory
