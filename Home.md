@@ -6,3 +6,4 @@ To use EJIC:
 
 To perform required tasks playbook must be created first. 
 Check out the list of available parameters and their documentation:
+- [CleanFolderContents](../CleanFolderContents)
