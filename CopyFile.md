@@ -61,7 +61,8 @@ This parameter specifies action name. _CopyFile_ value is required for this acti
 ```yaml
 Required: true
 Default Value: CopyFile
-Accepted Value: string
+Accepted Value: CopyFile
+Accepted Value Type: string
 Accepts Variables: false
 ```
 
@@ -71,7 +72,8 @@ This parameter specifies description of the action.
 ```yaml
 Required: false
 Default Value: none
-Accepted Value: string
+Accepted Value: any
+Accepted Value Type: string
 Accepts Variables: false
 ```
 
@@ -81,7 +83,8 @@ This parameter specifies absolute path to file which should be copied.
 ```yaml
 Required: true
 Default Value: none
-Accepted Value: string
+Accepted Value: any
+Accepted Value Type: string
 Accepts Variables: true
 ```
 
@@ -91,7 +94,8 @@ This parameter specifies absolute path to where file should be copied.
 ```yaml
 Required: true
 Default Value: none
-Accepted Value: string
+Accepted Value: any
+Accepted Value Type: string
 Accepts Variables: true
 ```
 
@@ -101,7 +105,8 @@ This parameter specifies if file should be overwritten in the destination path i
 ```yaml
 Required: false
 Default Value: false
-Accepted Value: boolean
+Accepted Value: true\false
+Accepted Value Type: boolean
 Accepts Variables: true
 ```
 
@@ -113,7 +118,8 @@ This parameter specifies how to check YAML file variables specified in the Folde
 ```yaml
 Required: false
 Default Value: none
-Accepted Value: boolean
+Accepted Value: true\false
+Accepted Value Type: boolean
 Accepts Variables: false
 ```
 
