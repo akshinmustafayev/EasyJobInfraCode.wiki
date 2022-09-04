@@ -19,3 +19,4 @@ The list of available actions in playbook and their documentation is listed belo
 - [InvokePowerShellScript](../wiki/InvokePowerShellScript) - Executes PowerShell script from the playbook
 - [InvokePowerShellScriptFile](../wiki/InvokePowerShellScriptFile) - Executes PowerShell script file
 - [MoveFile](../wiki/MoveFile) - Moves specified file to a new directory
+- [MoveFolder](../wiki/MoveFolder) - Moves folder and its contents to the specified destination
