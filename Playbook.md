@@ -37,6 +37,7 @@ Url:
 Version: 
 Copyright: 
 Variables: 
+Steps:
 ```
 
 ## PARAMETERS
@@ -116,4 +117,15 @@ Default Value: empty
 Accepted Value: array of the strings starting with $ character
 Accepted Value Type: array string
 Accepts Variables: false
+```
+
+### Steps
+This parameter specifies array of Steps to perform.
+
+```yaml
+Required: true
+Default Value: empty
+Accepted Value: array of actions
+Accepted Value Type: array of actions
+Accepts Variables: true
 ```
