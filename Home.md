@@ -1,13 +1,14 @@
-Welcome to the EasyJobInfraCode wiki!
+# Welcome to the EasyJobInfraCode wiki!
 
+## :loudspeaker: Get started
 To use EJIC:
 - Download and install .Net 6 runtime
 - Download the latest release and extract files to the desired directory
 
+## :keyboard: Usage
 EJIC works with __.yaml__ playbooks. To read more about structure of playbooks read [Playbook](../wiki/Playbook) wiki documentation first.
 
-To perform required tasks playbook must be created first. 
-Check out the list of available parameters and their documentation:
+The list of available actions in playbook and their documentation is listed below:
 - [CleanFolderContents](../wiki/CleanFolderContents) - Cleans all files and folders in the specified directory
 - [CopyFile](../wiki/CopyFile) - Copies specified file to a new directory
 - [CopyFolder](../wiki/CopyFolder) - Copies specified folder to a new directory
