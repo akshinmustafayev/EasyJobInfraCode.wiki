@@ -13,3 +13,4 @@ The list of available actions in playbook and their documentation is listed belo
 - [CopyFile](../wiki/CopyFile) - Copies specified file to a new directory
 - [CopyFolder](../wiki/CopyFolder) - Copies specified folder to a new directory
 - [CreateFile](../wiki/CreateFile) - Creates text file with the specified content in the given directory
+- [Debug](../wiki/Debug) - Outputs given text to console or file.
