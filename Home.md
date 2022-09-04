@@ -15,3 +15,4 @@ The list of available actions in playbook and their documentation is listed belo
 - [CreateFile](../wiki/CreateFile) - Creates text file with the specified content in the given directory
 - [Debug](../wiki/Debug) - Outputs given text to console or file
 - [DeleteFile](../wiki/DeleteFile) - Deletes specified file in a given directory
+- [DeleteFolder](../wiki/DeleteFolder) - Deletes specified directory
