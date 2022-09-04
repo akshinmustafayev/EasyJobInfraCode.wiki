@@ -40,6 +40,15 @@ Outputs given text to console or file. Can be useful during testing and logging.
     ExactVariableCheck: false
 ```
 
+### EXAMPLE 3
+
+```yaml
+  - ActionType: Debug
+    Destination: file
+    File: D:\log.txt
+    Message: $var2
+```
+
 ## PARAMETERS
 
 ### ActionType
