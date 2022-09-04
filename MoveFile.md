@@ -1,7 +1,7 @@
 # MoveFile
 
 ## SYNOPSIS
-Moves specified file to a new directory
+Moves specified file to a new directory.
 
 ## SYNTAX
 
