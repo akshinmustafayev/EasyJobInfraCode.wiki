@@ -1,7 +1,7 @@
 # CopyFolder
 
 ## SYNOPSIS
-Copy folder and its contents to the specified destination
+Copy folder and its contents to the specified destination.
 
 ## SYNTAX
 
