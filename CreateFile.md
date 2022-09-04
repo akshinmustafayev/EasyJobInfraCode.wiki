@@ -1,7 +1,7 @@
 # CreateFile
 
 ## SYNOPSIS
-Creates text file with the specified content in the given directory
+Creates text file with the specified content in the given directory.
 
 ## SYNTAX
 
