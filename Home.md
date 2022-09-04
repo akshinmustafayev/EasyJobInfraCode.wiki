@@ -17,3 +17,4 @@ The list of available actions in playbook and their documentation is listed belo
 - [DeleteFile](../wiki/DeleteFile) - Deletes specified file in a given directory
 - [DeleteFolder](../wiki/DeleteFolder) - Deletes specified directory
 - [InvokePowerShellScript](../wiki/InvokePowerShellScript) - Executes PowerShell script from the playbook
+- [InvokePowerShellScriptFile](../wiki/InvokePowerShellScriptFile) - Executes PowerShell script file
