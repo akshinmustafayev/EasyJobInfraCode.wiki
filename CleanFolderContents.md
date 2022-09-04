@@ -1,7 +1,7 @@
 # CleanFolderContents
 
 ## SYNOPSIS
-Cleans contents of the specified folder
+Cleans contents of the specified folder.
 
 ## SYNTAX
 
