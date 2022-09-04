@@ -1,7 +1,7 @@
 # MoveFolder
 
 ## SYNOPSIS
-Move folder and its contents to the specified destination.
+Moves folder and its contents to the specified destination.
 
 ## SYNTAX
 
