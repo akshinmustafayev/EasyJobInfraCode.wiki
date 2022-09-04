@@ -66,7 +66,7 @@ Accepts Variables: true
 ```
 
 ### ExactVariableCheck
-This parameter specifies how to check YAML file variables specified in the FolderName value. If value is:
+This parameter specifies how to check YAML file variables specified in other parameters. If value is:
 - _true_ - variable value will be set when it is a separated word. Example: $var1$var2 will not be considered as $var1 and $var2.
 - _false_ - variable value will be set even if it is not separated word . Example: $var1$var2 will be considered as $var1 and $var2.
 
