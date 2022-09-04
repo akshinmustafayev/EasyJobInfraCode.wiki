@@ -1,7 +1,7 @@
 # CopyFile
 
 ## SYNOPSIS
-Copies specified file to a new directory
+Copies specified file to a new directory.
 
 ## SYNTAX
 
