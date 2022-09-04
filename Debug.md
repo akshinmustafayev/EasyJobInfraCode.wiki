@@ -67,8 +67,8 @@ Accepts Variables: false
 ### Destination
 This parameter specifies Destination of the debug message. "console" or "file" must be specified. 
 If:
-* console - parameter Message is mandatory. File, Append, Encoding - not necessary. ActionDescription, ExactVariableCheck - are optional.
-* file - parameters File, Message are mandatory. Append, Encoding, ActionDescription, ExactVariableCheck - are optional.
+* console - parameter Message is mandatory; File, Append, Encoding - not necessary; ActionDescription, ExactVariableCheck - are optional.
+* file - parameters File, Message are mandatory; Append, Encoding; ActionDescription, ExactVariableCheck - are optional.
 
 ```yaml
 Required: false
