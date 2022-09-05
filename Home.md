@@ -21,3 +21,4 @@ The list of available actions in playbook and their documentation is listed belo
 - [MoveFile](../wiki/MoveFile) - Moves specified file to a new directory
 - [MoveFolder](../wiki/MoveFolder) - Moves folder and its contents to the specified destination
 - [ReadFile](../wiki/ReadFile) - Read specified file to memory and set data to variable
+- [RenameFile](../wiki/RenameFile) - Renames specified file
