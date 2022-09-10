@@ -24,3 +24,4 @@ The list of available actions in playbook and their documentation is listed belo
 - [RenameFile](../wiki/RenameFile) - Renames specified file
 - [RenameFolder](../wiki/RenameFolder) - Renames specified folder
 - [RunExecutable](../wiki/RunExecutable) - Executes application executable file
+- [Service](../wiki/Service) - Performs actions with the service
