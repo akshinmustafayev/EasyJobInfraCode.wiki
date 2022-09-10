@@ -23,3 +23,4 @@ The list of available actions in playbook and their documentation is listed belo
 - [ReadFile](../wiki/ReadFile) - Read specified file to memory and set data to variable
 - [RenameFile](../wiki/RenameFile) - Renames specified file
 - [RenameFolder](../wiki/RenameFolder) - Renames specified folder
+- [RunExecutable](../wiki/RunExecutable) - Executes application executable file
