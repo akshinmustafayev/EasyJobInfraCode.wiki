@@ -26,3 +26,4 @@ The list of available actions in playbook and their documentation is listed belo
 - [RunExecutable](../wiki/RunExecutable) - Executes application executable file
 - [Service](../wiki/Service) - Performs actions with the service
 - [SetVariableValue](../wiki/SetVariableValue) - Sets value to variable
+- [Wait](../wiki/Wait) - Pauses process for the specified seconds
